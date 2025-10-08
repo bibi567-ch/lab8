@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de Animaciones CSS - Laboratorio 8">
+    <title>Animaciones CSS | Lab 8</title>
+    <link rel="stylesheet" href="animaciones-styles.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-toggle" class="theme-toggle-checkbox">
+    <label for="theme-toggle" class="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">
+        <svg class="sun-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+        <svg class="moon-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+    </label>
+
+    <a href="index.html" class="back-button" title="Volver al inicio">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="19" y1="12" x2="5" y2="12"/>
+            <polyline points="12 19 5 12 12 5"/>
+        </svg>
+        Volver
+    </a>
+
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <span class="badge">✨ Animations</span>
+                <h1 class="title">Galería de Animaciones</h1>
+                <p class="subtitle">Explora 12 efectos únicos creados con CSS y HTML </p>
+            </div>
+        </header>
+
+        <main class="animations-grid">
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">01</span>
+                    <input type="checkbox" id="info-1" class="info-checkbox">
+                    <label for="info-1" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box bounce">
+                    <span class="icon">⚽</span>
+                </div>
+                <div class="card-content">
+                    <h3>Bounce</h3>
+                    <p>Efecto de rebote continuo perfecto para llamar la atención</p>
+                    <div class="card-tags">
+                        <span class="tag">Keyframes</span>
+                        <span class="tag">Transform</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">02</span>
+                    <input type="checkbox" id="info-2" class="info-checkbox">
+                    <label for="info-2" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box rotate">
+                    <span class="icon">⚙️</span>
+                </div>
+                <div class="card-content">
+                    <h3>Rotate</h3>
+                    <p>Rotación infinita suave ideal para indicadores de carga</p>
+                    <div class="card-tags">
+                        <span class="tag">Rotate</span>
+                        <span class="tag">Linear</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">03</span>
+                    <input type="checkbox" id="info-3" class="info-checkbox">
+                    <label for="info-3" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box pulse">
+                    <span class="icon">❤️</span>
+                </div>
+                <div class="card-content">
+                    <h3>Pulse</h3>
+                    <p>Latido pulsante que simula un corazón latiendo</p>
+                    <div class="card-tags">
+                        <span class="tag">Scale</span>
+                        <span class="tag">Ease-in-out</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">04</span>
+                    <input type="checkbox" id="info-4" class="info-checkbox">
+                    <label for="info-4" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box slide">
+                    <span class="icon">🚗</span>
+                </div>
+                <div class="card-content">
+                    <h3>Slide</h3>
+                    <p>Deslizamiento horizontal suave de ida y vuelta</p>
+                    <div class="card-tags">
+                        <span class="tag">TranslateX</span>
+                        <span class="tag">Loop</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">05</span>
+                    <input type="checkbox" id="info-5" class="info-checkbox">
+                    <label for="info-5" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box shake">
+                    <span class="icon">🔔</span>
+                </div>
+                <div class="card-content">
+                    <h3>Shake</h3>
+                    <p>Sacudida vibrante para notificaciones y alertas</p>
+                    <div class="card-tags">
+                        <span class="tag">Vibration</span>
+                        <span class="tag">Multi-step</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">06</span>
+                    <input type="checkbox" id="info-6" class="info-checkbox">
+                    <label for="info-6" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box flip">
+                    <span class="icon">🎴</span>
+                </div>
+                <div class="card-content">
+                    <h3>Flip</h3>
+                    <p>Volteo en 3D sobre el eje Y con perspectiva</p>
+                    <div class="card-tags">
+                        <span class="tag">3D</span>
+                        <span class="tag">RotateY</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">07</span>
+                    <input type="checkbox" id="info-7" class="info-checkbox">
+                    <label for="info-7" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box fade">
+                    <span class="icon">👻</span>
+                </div>
+                <div class="card-content">
+                    <h3>Fade</h3>
+                    <p>Aparición y desaparición gradual con opacidad</p>
+                    <div class="card-tags">
+                        <span class="tag">Opacity</span>
+                        <span class="tag">Smooth</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">08</span>
+                    <input type="checkbox" id="info-8" class="info-checkbox">
+                    <label for="info-8" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box scale">
+                    <span class="icon">🎈</span>
+                </div>
+                <div class="card-content">
+                    <h3>Scale</h3>
+                    <p>Cambio de tamaño dinámico como un globo inflándose</p>
+                    <div class="card-tags">
+                        <span class="tag">Scale</span>
+                        <span class="tag">Expand</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">09</span>
+                    <input type="checkbox" id="info-9" class="info-checkbox">
+                    <label for="info-9" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box rainbow">
+                    <span class="icon">🌈</span>
+                </div>
+                <div class="card-content">
+                    <h3>Rainbow</h3>
+                    <p>Cambio de colores del arcoíris con gradientes</p>
+                    <div class="card-tags">
+                        <span class="tag">Gradient</span>
+                        <span class="tag">Colors</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">10</span>
+                    <input type="checkbox" id="info-10" class="info-checkbox">
+                    <label for="info-10" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box swing">
+                    <span class="icon">🎭</span>
+                </div>
+                <div class="card-content">
+                    <h3>Swing</h3>
+                    <p>Balanceo suave como un péndulo en movimiento</p>
+                    <div class="card-tags">
+                        <span class="tag">Rotate</span>
+                        <span class="tag">Origin</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">11</span>
+                    <input type="checkbox" id="info-11" class="info-checkbox">
+                    <label for="info-11" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box glow">
+                    <span class="icon">✨</span>
+                </div>
+                <div class="card-content">
+                    <h3>Glow</h3>
+                    <p>Efecto de brillo pulsante con box-shadow</p>
+                    <div class="card-tags">
+                        <span class="tag">Shadow</span>
+                        <span class="tag">Glow</span>
+                    </div>
+                </div>
+            </article>
+            <article class="animation-card">
+                <div class="card-header">
+                    <span class="card-number">12</span>
+                    <input type="checkbox" id="info-12" class="info-checkbox">
+                    <label for="info-12" class="info-btn" title="Info">ℹ️</label>
+                </div>
+                <div class="animation-box wave">
+                    <span class="icon">🌊</span>
+                </div>
+                <div class="card-content">
+                    <h3>Wave</h3>
+                    <p>Movimiento ondulante que simula olas del mar</p>
+                    <div class="card-tags">
+                        <span class="tag">Complex</span>
+                        <span class="tag">Multi-axis</span>
+                    </div>
+                </div>
+            </article>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p> <strong>Laboratorio 8</strong> - Animaciones de mi sitio Web Avanzado</p>
+                    <p>Taller de Programación 2025</p>
+                </div>
+                <div class="footer-right">
+                    <a href="index.html">Volver al inicio</a>
+                    <a href="#">Ir arriba ↑</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Hecho con HTML y CSS</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
